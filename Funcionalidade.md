@@ -46,10 +46,3 @@ Implementa protocolos robustos de segurança para proteger a privacidade dos usu
 
 -Atualizações:
 Compromisso com atualizações regulares para melhorar a eficiência do reconhecimento de voz, adicionar novos recursos de acessibilidade e aprimorar a experiência geral do usuário.
-## Empresa: 
- - Uma empresa destinada para idosos e PCD receberem serviços prestados por cuidadores que trabalharão para esta empresa.
- - Os idosos e PCD poderão solicitar serviços como: Ir ao mercado; Fazer compras; Ir ao banco; Lotéricas; Hospitais; Fármacias; Igrejas, etc.
- - Os cuidadores poderão prestar esses serviços de acordo com a agenda dos clientes.
-
--Compatibilidade:
-Desenvolvido para funcionar perfeitamente tanto em dispositivos Android quanto iOS, garantindo que pessoas com diferentes smartphones possam utilizar a plataforma sem restrições.
