@@ -34,15 +34,15 @@ Abaixo tem algumas funcionalidades especificas do aplicativo:
    - Disponibilização de informações sobre o motorista, como foto e descrição, para que os usuários possam reconhecê-los facilmente.
    - Opção para solicitar motoristas que falam língua de sinais, se necessário.
      
--Chat por Voz Intuitivo:
+- Chat por Voz Intuitivo:
 O aplicativo oferece um chat por voz intuitivo, permitindo que usuários com diferentes tipos de deficiências possam se comunicar de maneira eficaz.
 A interface é projetada para ser fácil de usar, com comandos de voz simples para enviar mensagens, iniciar chamadas e interagir de forma natural.
 
--Reconhecimento de Voz Avançado:
+- Reconhecimento de Voz Avançado:
 Utiliza tecnologia de reconhecimento de voz avançada para compreender com precisão os comandos e mensagens dos usuários, proporcionando uma comunicação eficiente e livre de barreiras.
 
--Segurança e Privacidade:
+- Segurança e Privacidade:
 Implementa protocolos robustos de segurança para proteger a privacidade dos usuários, garantindo que todas as interações no chat por voz sejam seguras e confidenciais.
 
--Atualizações:
+- Atualizações:
 Compromisso com atualizações regulares para melhorar a eficiência do reconhecimento de voz, adicionar novos recursos de acessibilidade e aprimorar a experiência geral do usuário.
