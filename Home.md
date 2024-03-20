@@ -1,1 +1,0 @@
-Welcome to the ANALISE-E-PROJETO-DE-SISTEMAS wiki!
