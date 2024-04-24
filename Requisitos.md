@@ -22,12 +22,14 @@
 > - US004 - Como usuário do CareMe, quero poder avaliar os cuidadores após cada serviço para garantir a qualidade dos serviços prestados e selecionar os melhores profissionais para futuros atendimentos.
 > - US008 - Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite.
 > - US016 - Eu como usuário do aplicativo CareMe, gostaria de um botão de emergência que conectasse com serviços de apoio, para casos de emergências medicas ou situações de segurança.
-> - US018 - "Como usuário do CareMe Seria incrível ter um recurso de rastreamento de saúde no CareMe para monitorar minha condição física e medicamentos."
-> - US019 - "Como usuário do CareMe Gostaria de uma comunidade online no CareMe para interagir com outros usuários e compartilhar experiências."
-> - US021 - "Eu como usuario do aplicativo CareMe, quero um recurso de geoolocalizaçao em tempo real, para que eu possa acompanhar o cuidador chegando ao meu local.
+> - US018 - Como usuário do CareMe Seria incrível ter um recurso de rastreamento de saúde no CareMe para monitorar minha condição física e medicamentos.
+> - US019 - Como usuário do CareMe Gostaria de uma comunidade online no CareMe para interagir com outros usuários e compartilhar experiências."
+> - US022 - Eu como usuário do aplicativo CareMe, quero um recurso de geolocalizaçao em tempo real, para que eu possa acompanhar o cuidador chegando ao meu local.
+> - US023 - Eu, como usuário do CareMe, gostaria de uma funcionalidade de lembrete de medicamentos integrada ao aplicativo, onde eu possa configurar lembretes para tomar meus medicamentos nos horários corretos, ajudando a manter minha saúde em dia.
 
 ## Would Have:
-> - US020 - "Eu como usuário do aplicativo CareMe, gostaria de um sistema de promoções e/ou descontos especiais para clientes frequentes, para incentivar o uso continuo do aplicativo"
+> - US021 - Eu como usuário do aplicativo CareMe, gostaria de um sistema de promoções e/ou descontos especiais para clientes frequentes, para incentivar o uso continuo do aplicativo.
+> - US024 - Como usuário do CareMe, gostaria de uma opção de consulta virtual com profissionais de saúde, como médicos ou enfermeiros, para receber orientações e diagnósticos sem sair de casa, facilitando o acesso aos cuidados de saúde.
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
@@ -292,6 +294,58 @@
 | Pós-condição: | Usuários têm acesso a descontos exclusivos por meio do aplicativo CareMe |
 | Efeitos colaterais: | Aumento da fidelidade dos usuários e aumento do uso do aplicativo |
 
+| RQF - 21 | Sistema de Promoções e Descontos para Clientes Frequentes |
+|-|-|
+| Função: | Implementar um sistema de promoções e descontos para clientes frequentes |
+| Descrição: | Este sistema oferece promoções e descontos especiais para usuários frequentes do aplicativo CareMe, incentivando o uso contínuo da plataforma. |
+| Entradas: | Dados de uso do aplicativo, preferências do usuário |
+| Origem: | Banco de dados do aplicativo CareMe |
+| Saídas: | Ofertas de promoções e descontos |
+| Destino: | Interface do aplicativo CareMe |
+| Ação: | O aplicativo identificará usuários frequentes com base em seu histórico de uso e oferecerá promoções e descontos exclusivos, personalizados de acordo com suas preferências e necessidades. |
+| Pré-condição: | Identificação de clientes frequentes e disponibilidade de ofertas promocionais |
+| Pós-condição: | Usuários frequentes têm acesso a promoções e descontos especiais, incentivando o uso continuo do aplicativo |
+| Efeitos colaterais: | Aumento da fidelidade do cliente e aumento do uso do aplicativo |
+
+| RQF - 22 | Recurso de Geolocalização em Tempo Real |
+|-|-|
+| Função: | Implementar um recurso de geolocalização em tempo real |
+| Descrição: | Este recurso permite aos usuários do aplicativo CareMe acompanhar o cuidador em tempo real, visualizando sua localização enquanto ele se aproxima do local de prestação de serviço. |
+| Entradas: | Dados de localização do cuidador |
+| Origem: | Dispositivo móvel do cuidador, aplicativo CareMe |
+| Saídas: | Informações de localização em tempo real |
+| Destino: | Dispositivo móvel do usuário (aplicativo CareMe) |
+| Ação: | O aplicativo permitirá que os usuários visualizem a localização do cuidador em tempo real através de um mapa interativo, mostrando sua rota e atualizando continuamente sua posição enquanto se aproxima do local do serviço. |
+| Pré-condição: | Ativação do recurso de geolocalização pelo cuidador e consentimento do usuário |
+| Pós-condição: | Usuários podem acompanhar o cuidador em tempo real até o local de prestação de serviço |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 23 | Funcionalidade de Lembrete de Medicamentos |
+|-|-|
+| Função: | Permitir aos usuários configurar lembretes para tomar medicamentos nos horários corretos |
+| Descrição: | Esta funcionalidade visa ajudar os usuários a manter sua saúde em dia, lembrando-os de tomar seus medicamentos nos horários prescritos |
+| Entradas: | Horários dos medicamentos, tipo de medicamento |
+| Origem: | Usuário do aplicativo CareMe |
+| Saídas: | Notificações de lembrete |
+| Destino: | Dispositivo móvel do usuário (aplicativo CareMe) |
+| Ação: | O aplicativo permitirá que os usuários configurem lembretes para cada medicamento, com base nos horários prescritos, e enviará notificações no momento programado para lembrá-los de tomar o medicamento |
+| Pré-condição: | Registro dos medicamentos e seus horários de administração no sistema |
+| Pós-condição: | Usuários recebem notificações de lembrete nos horários programados para tomar seus medicamentos |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 24 | Consulta Virtual com Profissionais de Saúde |
+|-|-|
+| Função: | Oferecer uma opção de consulta virtual com profissionais de saúde |
+| Descrição: | Esta funcionalidade permite aos usuários realizar consultas médicas ou receber orientações de enfermagem remotamente, sem precisar sair de casa, para facilitar o acesso aos cuidados de saúde |
+| Entradas: | Dados do usuário, informações médicas relevantes |
+| Origem: | Usuário do aplicativo CareMe |
+| Saídas: | Sessão de consulta virtual, orientações médicas |
+| Destino: | Dispositivo móvel do usuário (aplicativo CareMe) |
+| Ação: | O aplicativo fornecerá uma plataforma para agendar e realizar consultas virtuais com profissionais de saúde, onde os usuários poderão interagir com médicos ou enfermeiros através de chamadas de vídeo ou mensagens, recebendo orientações e diagnósticos adequados |
+| Pré-condição: | Agendamento da consulta virtual, registro médico do usuário no sistema |
+| Pós-condição: | Usuários recebem orientações médicas ou diagnósticos sem sair de casa, por meio de uma consulta virtual |
+| Efeitos colaterais: | Nenhum |
+
 ### Requisitos não-funcionais:
 > - RQNF001 - O aplicativo deve pesar menos que 1GB. [Tamanho]
 > - RQNF002 - O aplicativo deve encontrar motorista em menos de 10 minutos. [Velocidade]
@@ -311,41 +365,45 @@
 > - RQNF016 - O aplicativo deve ter uma disponibilidade constante e poucas falhas. [Confiabilidade]
 
 ## Matriz de Rastreabilidade
-| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 | US017 | US018 | US019 | US020 |
-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-| RQF-01 | | | |x| | | | | | | | | | | | | | | | |
-| RQF-02 |x| | | | | | | | | | | | | | | | | | | |
-| RQF-03 | |x| | | | | | | | | | | | | | | | | | |
-| RQF-04 | | |x| | | | | | | | | | | | | | | | | |
-| RQF-05 | | | | |x| | | | | | | | | | | | | | | |
-| RQF-06 | | | | | | | | |x| | | | | | | | | | | |
-| RQF-07 | | | | | | | | | |x| | | | | | | | | | |
-| RQF-08 | | | | | | | | | | |x| | | | | | | | | |
-| RQF-09 | | | | | | | | | | | |X| | | | | | | | |
-| RQF-10 | | | | | |X| | | | | | | | | | | | | | |
-| RQF-11 | | | | | | |X| | | | | | | | | | | | | |
-| RQF-12 | | | | | | | |X| | | | | | | | | | | | |
-| RQF-13 | | | | | | | | | | | | |x| | | | | | | |
-| RQF-14 | | | | | | | | | | | | | |x| | | | | | |
-| RQF-15 | | | | | | | | | | | | | | |x| | | | | |
-| RQF-16 | | | | | | | | | | | | | | | |x| | | | |
-| RQF-17 | | | | | | | | | | | | | | | | |x| | | |
-| RQF-18 | | | | | | | | | | | | | | | | | |x| | |
-| RQF-19 | | | | | | | | | | | | | | | | | | |x| |
-| RQF-20 | | | | | | | | | | | | | | | | | | | |x|
-| RQNF-01 | | | | | | | | | | | | | | | | | | | |
-| RQNF-02 | | | | | | | | | | | | | | | | | | | |
-| RQNF-03 | | | | | | | | | | | | | | | | | | | |
-| RQNF-04 | | | | | | | | | | | | | | | | | | | |
-| RQNF-05 | | | | | | | | | | | | | | | | | | | |
-| RQNF-06 | | | | | | | | | | | | | | | | | | | |
-| RQNF-07 | | | | | | | | | | | | | | | | | | | |
-| RQNF-08 | | | | | | | | | | | | | | | | | | | |
-| RQNF-09 | | | | | | | | | | | | | | | | | | | |
-| RQNF-10 | | | | | | | | | | | | | | | | | | | |
-| RQNF-11 | | | | | | | | | | | | | | | | | | | |
-| RQNF-12 | | | | | | | | | | | | | | | | | | | |
-| RQNF-13 | | | | | | | | | | | | | | | | | | | |
-| RQNF-14 | | | | | | | | | | | | | | | | | | | |
-| RQNF-15 | | | | | | | | | | | | | | | | | | | |
-| RQNF-16 | | | | | | | | | | | | | | | | | | | |
+| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 | US017 | US018 | US019 | US020 | US021 | US022 | US023 | US024 |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| RQF-01 | | | |x| | | | | | | | | | | | | | | | | | | | |
+| RQF-02 |x| | | | | | | | | | | | | | | | | | | | | | | |
+| RQF-03 | |x| | | | | | | | | | | | | | | | | | | | | | |
+| RQF-04 | | |x| | | | | | | | | | | | | | | | | | | | | |
+| RQF-05 | | | | |x| | | | | | | | | | | | | | | | | | | |
+| RQF-06 | | | | | | | | |x| | | | | | | | | | | | | | | |
+| RQF-07 | | | | | | | | | |x| | | | | | | | | | | | | | |
+| RQF-08 | | | | | | | | | | |x| | | | | | | | | | | | | |
+| RQF-09 | | | | | | | | | | | |X| | | | | | | | | | | | |
+| RQF-10 | | | | | |X| | | | | | | | | | | | | | | | | | |
+| RQF-11 | | | | | | |X| | | | | | | | | | | | | | | | | |
+| RQF-12 | | | | | | | |X| | | | | | | | | | | | | | | | |
+| RQF-13 | | | | | | | | | | | | |x| | | | | | | | | | | |
+| RQF-14 | | | | | | | | | | | | | |x| | | | | | | | | | |
+| RQF-15 | | | | | | | | | | | | | | |x| | | | | | | | | |
+| RQF-16 | | | | | | | | | | | | | | | |x| | | | | | | | |
+| RQF-17 | | | | | | | | | | | | | | | | |x| | | | | | | |
+| RQF-18 | | | | | | | | | | | | | | | | | |x| | | | | | |
+| RQF-19 | | | | | | | | | | | | | | | | | | |x| | | | | |
+| RQF-20 | | | | | | | | | | | | | | | | | | | |x| | | | |
+| RQF-20 | | | | | | | | | | | | | | | | | | | | |x| | | |
+| RQF-20 | | | | | | | | | | | | | | | | | | | | | |x| | |
+| RQF-20 | | | | | | | | | | | | | | | | | | | | | | |x| |
+| RQF-20 | | | | | | | | | | | | | | | | | | | | | | | |x|
+| RQNF-01 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-02 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-03 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-04 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-05 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-06 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-07 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-08 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-09 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-10 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-11 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-12 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-13 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-14 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-15 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-16 | | | | | | | | | | | | | | | | | | | | | | | |
