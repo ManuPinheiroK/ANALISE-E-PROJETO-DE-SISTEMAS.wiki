@@ -84,7 +84,7 @@
 | RQNF-03 | | | | |
 | RQNF-04 | | | | |
 
-## Requisitos de usuário
+## Requisitos de usuário 2
 ### Must Have:
 > - US001 - "Quero a capacidade de personalizar minhas preferências de assistência para cada tipo de serviço."
 > - US002 - "Como cuidadora, quero acesso fácil ao histórico de serviços prestados."
