@@ -1,7 +1,7 @@
 ## Requisitos de usuário
 ### Must Have:
 > - US001 - Como usuário do CareMe, quero poder agendar serviços de acordo com minha disponibilidade, facilitando a organização da minha rotina.
-> - US002 - Quero a capacidade de personalizar minhas preferências de assistência para cada tipo de serviço no cadastro.
+> - US005 - Quero a capacidade de personalizar minhas preferências de assistência para cada tipo de serviço no cadastro.
 > - US003 - Como cuidadora, quero acesso fácil ao histórico de serviços prestados.
 > - US009 - Eu, como usuário, gostaria que o aplicativo mostrasse o custo das minhas viagens para que eu possa ter controle financeiro dos meus gastos.
 > - US011 - Eu, como cuidador gostaria que o aplicativo mostrasse as necessidades de cada usuário para que eu possa lidar com cada um.
@@ -9,7 +9,7 @@
 
 ## Should Have:
 > - US002 - Como usuário do CareMe, quero ter suporte em vários idiomas para facilitar o uso do aplicativo por pessoas de diferentes nacionalidades e culturas.
-> - US005 - Como usuário do CareMe, quero receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes para me manter informado em tempo real.
+> - US007 - Como usuário do CareMe, quero receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes para me manter informado em tempo real.
 > - US006 - Como usuário com deficiência visual, preciso de suporte para leitores de tela no aplicativo.
 > - US010 - Eu, como usuário gostaria que o aplicativo mostrasse se o carro do cuidador é apto para minha cadeira de rodas para que ele consiga guardá-la.
 
@@ -140,6 +140,45 @@
 | Pós-condição: | Usuários têm visibilidade da localização atual do motorista em tempo real |
 | Efeitos colaterais: | Nenhum |
 
+| RQF - 10 | Suporte para Leitores de Tela |
+|-|-|
+| Função: | Fornecer suporte para leitores de tela no aplicativo |
+| Descrição: | Este requisito tem como objetivo garantir que o aplicativo seja acessível para usuários com deficiência visual, fornecendo suporte completo para leitores de tela. |
+| Entradas: | Interactions do usuário no aplicativo |
+| Origem: | Dispositivo do usuário |
+| Saídas: | Áudio ou representações em Braille das informações exibidas na tela |
+| Destino: | Leitores de tela utilizados pelos usuários |
+| Ação: | O aplicativo será desenvolvido de forma a fornecer informações adequadas para leitores de tela, permitindo que usuários com deficiência visual interajam com todas as funcionalidades do aplicativo de maneira eficaz. |
+| Pré-condição: | Desenvolvimento do aplicativo com considerações de acessibilidade para leitores de tela |
+| Pós-condição: | Usuários com deficiência visual podem utilizar o aplicativo com leitores de tela de forma eficiente |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 11 | Notificações em Tempo Real |
+|-|-|
+| Função: | Receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes |
+| Descrição: | Este requisito visa proporcionar aos usuários do CareMe a capacidade de receber notificações em tempo real sobre agendamentos de cuidadores, chegadas dos mesmos e outros eventos relevantes, mantendo-os informados sobre o andamento dos serviços. |
+| Entradas: | Agendamentos, chegadas de cuidadores, e outros eventos importantes |
+| Origem: | Sistema de agendamento e monitoramento do CareMe |
+| Saídas: | Notificações push ou mensagens no aplicativo |
+| Destino: | Dispositivo móvel dos usuários |
+| Ação: | O sistema enviará notificações em tempo real para os usuários do CareMe sobre agendamentos confirmados, chegadas de cuidadores e outros eventos importantes, garantindo que estejam sempre informados sobre o status de seus serviços. |
+| Pré-condição: | Agendamentos e eventos importantes registrados no sistema |
+| Pós-condição: | Usuários recebem notificações em tempo real para se manterem informados sobre seus serviços |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 12 | Modo Noturno |
+|-|-|
+| Função: | Implementar um modo noturno no aplicativo |
+| Descrição: | Este requisito tem como objetivo oferecer aos usuários a opção de utilizar um modo noturno no aplicativo, facilitando a leitura durante a noite e reduzindo o cansaço visual. |
+| Entradas: | Ativação do modo noturno |
+| Origem: | Usuário do aplicativo |
+| Saídas: | Interface do aplicativo com cores adaptadas ao modo noturno |
+| Destino: | Dispositivo do usuário |
+| Ação: | O aplicativo permitirá que os usuários ativem o modo noturno, alterando a paleta de cores da interface para tons mais escuros, reduzindo o brilho e melhorando a legibilidade durante a noite. |
+| Pré-condição: | Opção de modo noturno disponível no aplicativo |
+| Pós-condição: | Usuários podem alternar entre o modo noturno e o modo padrão conforme sua preferência de iluminação |
+| Efeitos colaterais: | Nenhum |
+
 ### Requisitos não-funcionais:
 > - RQNF001 - O aplicativo deve pesar menos que 1GB. [Tamanho]
 > - RQNF002 - O aplicativo deve encontrar motorista em menos de 10 minutos. [Velocidade]
@@ -161,7 +200,10 @@
 | RQF-06 | | | | | | | | |x| | | | |
 | RQF-07 | | | | | | | | | |x| | | |
 | RQF-08 | | | | | | | | | | |x| | |
-| RQF-09 | | | | | | | | | | | |x| |
+| RQF-09 | | | | | | | | | | | |X| |
+| RQF-10 | | | | | |X| | | | | | | |
+| RQF-11 | | | | | | |X| | | | | | |
+| RQF-12 | | | | | | | |X| | | | | |
 | RQNF-01 | | | | | | | | | | | | |
 | RQNF-02 | | | | | | | | | | | | |
 | RQNF-03 | | | | | | | | | | | | |
