@@ -83,3 +83,48 @@
 | RQNF-02 | | | | |
 | RQNF-03 | | | | |
 | RQNF-04 | | | | |
+
+## Requisitos de usuário
+### Must Have:
+> - US001 - "Quero a capacidade de personalizar minhas preferências de assistência para cada tipo de serviço."
+> - US002 - "Como cuidadora, quero acesso fácil ao histórico de serviços prestados."
+
+## Should Have:
+> - US003 - "Como usuário com deficiência visual, preciso de suporte para leitores de tela no aplicativo."
+
+## Could Have:
+> - US004 - "Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite."
+
+## Would Have:
+> -
+
+## Requisitos de Sistema
+### Requisitos Funcionais
+| RQF - 5 | Cadastrar o usuário. | 
+|-|-| 
+| Função: | Cadastro de usuário. | 
+| Descrição: | Permitir que os usuários se cadastrem na plataforma de acordo com a preferencia para cada tipo de serviço.  | 
+| Entradas: | Dados do usuário (nome, idade, preferencia para cada tipo de serviço, endereço, etc.). |
+| Origem: | Usuário. |
+| Saídas: | Mensagem de confirmação. |
+| Destino: | Banco de dados de Usuários do CareMe. |
+| Ação: | Armazenar informações do usuário. |
+| Requer: | Dados pessoais do usuário. |
+| Pré-condição: | Nenhuma. |
+| Pós-condição: | Usuário cadastrado com sucesso no CareMe. |
+| Efeitos colaterais: | Potencial risco de vazamento de dados pessoais. |
+
+### Requisitos não-funcionais:
+> - RQNF001 - O aplicativo deve estar disponível para download em todas as plataformas. [Download]
+> - RQNF002 - O aplicativo deve ser guardada com a maior segurança possível. [Segurança]
+> - RQNF003 - Deve ser projetado para suportar futuras atualizações de hardware e software. [Portabilidade]
+> - RQNF004 -  O sistema deve ser intuitivo e fácil de usar para os usuários idosos e pessoas com deficiência, com interface adaptável. [Usabilidade e Acessibilidade]
+
+## Matriz de Rastreabilidade
+| | US001 | US002 | US003 | US003 |
+|-|-|-|-|-|
+| RQF-05  |x| | | |
+| RQNF-01 | | | | |
+| RQNF-02 | | | | |
+| RQNF-03 | | | | |
+| RQNF-04 | | | | |
