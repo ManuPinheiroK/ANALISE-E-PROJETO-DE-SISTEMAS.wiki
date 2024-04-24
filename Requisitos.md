@@ -367,6 +367,10 @@
 > - RQNF018 - O aplicativo deve ser capaz de se integrar facilmente com sistemas de gerenciamento de saúde eletrônica (EHR) para permitir o compartilhamento seguro de informações médicas relevantes entre os cuidadores e os profissionais de saúde. [Interoperabilidade]
 > - RQNF019 - O aplicativo deve ser capaz de integrar serviços de apoio para ajuda medica e de segurança do usuário [interoperabilidade]
 > - RQNF020 - O aplicativo deve garantir a segurança do usuário ao deixar ele nas mãos de um "desconhecido" [Segurança]
+> - RQNF021 - O aplicativo deve implementar as políticas e procedimentos para backup regular de dados do usuário e capacidade de restaurar rapidamente os dados em caso de perda ou corrupção.  [Robustez]
+> - RQNF022 - O aplicativo deve oferecer suporte técnico eficiente e serviços de atendimento ao cliente para ajudar os usuários com problemas técnicos, dúvidas ou feedback. [Confiabilidade]
+> - RQNF023 - Capacidade do aplicativo de realizar atualizações automáticas de software para garantir que os usuários tenham sempre a versão mais recente e segura do aplicativo. [Confiabilidade]
+> - RQNF024 - Os aplicativos devem ser intuitivos e fáceis de usar, principalmente para idosos e deficientes. Isso pode incluir design de interface simples, feedback claro e instruções claras. [Facilidade de uso]
 
 ## Matriz de Rastreabilidade
 | | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 | US017 | US018 | US019 | US020 | US021 | US022 | US023 | US024 |
@@ -413,3 +417,9 @@
 | RQNF-16 | | | | | | | | | | | | | | | | | | | | | | | |
 | RQNF-17 | | | | | | | | | | | | | | | | | | | | | | | |
 | RQNF-18 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-19 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-20 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-21 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-22 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-23 | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-24 | | | | | | | | | | | | | | | | | | | | | | | |
