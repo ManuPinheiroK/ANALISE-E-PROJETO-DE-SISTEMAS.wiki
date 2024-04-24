@@ -1,13 +1,17 @@
 ## Requisitos de usuário
 ### Must Have:
 > - US001 - Como usuário do CareMe, quero poder agendar serviços de acordo com minha disponibilidade, facilitando a organização da minha rotina.
+> - US002 - "Quero a capacidade de personalizar minhas preferências de assistência para cada tipo de serviço no cadastro."
+> - US003 - "Como cuidadora, quero acesso fácil ao histórico de serviços prestados."
 
 ## Should Have:
 > - US002 - Como usuário do CareMe, quero ter suporte em vários idiomas para facilitar o uso do aplicativo por pessoas de diferentes nacionalidades e culturas.
-> - US003 - Como usuário do CareMe, quero receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes para me manter informado em tempo real.
+> - US005 - Como usuário do CareMe, quero receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes para me manter informado em tempo real.
+> - US006 - "Como usuário com deficiência visual, preciso de suporte para leitores de tela no aplicativo."
 
 ## Could Have:
 > - US004 - Como usuário do CareMe, quero poder avaliar os cuidadores após cada serviço para garantir a qualidade dos serviços prestados e selecionar os melhores profissionais para futuros atendimentos.
+> - US008 - "Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite."
 
 ## Would Have:
 > -
@@ -66,40 +70,6 @@
 | Pós-condição: | O usuário recebe notificações personalizadas sobre os eventos importantes. |
 | Efeitos colaterais: | Nenhum. |
 
-### Requisitos não-funcionais:
-> - RQNF001 - O aplicativo deve pesar menos que 1GB. [Tamanho]
-> - RQNF002 - O aplicativo deve encontrar motorista em menos de 10 minutos. [Velocidade]
-> - RQNF003 - Os motoristas e cuidadores do aplicativo devem ter o CNH verificado. [Confiabilidade]
-> - RQNF004 - Os clientes tem que ter a identidade confirmada no aplicativo. [Confiabilidade]
-
-## Matriz de Rastreabilidade
-| | US001 | US002 | US003 | US003 |
-|-|-|-|-|-|
-| RQF-01 | | | |x|
-| RQF-02 |x| | | |
-| RQF-03 | |x| | |
-| RQF-04 | | |x| |
-| RQNF-01 | | | | |
-| RQNF-02 | | | | |
-| RQNF-03 | | | | |
-| RQNF-04 | | | | |
-
-## Requisitos de usuário 2
-### Must Have:
-> - US001 - "Quero a capacidade de personalizar minhas preferências de assistência para cada tipo de serviço no cadastro."
-> - US002 - "Como cuidadora, quero acesso fácil ao histórico de serviços prestados."
-
-## Should Have:
-> - US003 - "Como usuário com deficiência visual, preciso de suporte para leitores de tela no aplicativo."
-
-## Could Have:
-> - US004 - "Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite."
-
-## Would Have:
-> -
-
-## Requisitos de Sistema
-### Requisitos Funcionais
 | RQF - 5 | Cadastrar o usuário. | 
 |-|-| 
 | Função: | Cadastro de usuário. | 
@@ -115,16 +85,28 @@
 | Efeitos colaterais: | Potencial risco de vazamento de dados pessoais. |
 
 ### Requisitos não-funcionais:
-> - RQNF001 - O aplicativo deve estar disponível para download em todas as plataformas. [Download]
-> - RQNF002 - O aplicativo deve ser guardada com a maior segurança possível. [Segurança]
-> - RQNF003 - Deve ser projetado para suportar futuras atualizações de hardware e software. [Portabilidade]
-> - RQNF004 -  O sistema deve ser intuitivo e fácil de usar para os usuários idosos e pessoas com deficiência, com interface adaptável. [Usabilidade e Acessibilidade]
+> - RQNF001 - O aplicativo deve pesar menos que 1GB. [Tamanho]
+> - RQNF002 - O aplicativo deve encontrar motorista em menos de 10 minutos. [Velocidade]
+> - RQNF003 - Os motoristas e cuidadores do aplicativo devem ter o CNH verificado. [Confiabilidade]
+> - RQNF004 - Os clientes tem que ter a identidade confirmada no aplicativo. [Confiabilidade]
+> - RQNF005 - O aplicativo deve estar disponível para download em todas as plataformas. [Download]
+> - RQNF006 - O aplicativo deve ser guardada com a maior segurança possível. [Segurança]
+> - RQNF007 - Deve ser projetado para suportar futuras atualizações de hardware e software. [Portabilidade]
+> - RQNF008 -  O sistema deve ser intuitivo e fácil de usar para os usuários idosos e pessoas com deficiência, com interface adaptável. [Usabilidade e Acessibilidade]
 
 ## Matriz de Rastreabilidade
-| | US001 | US002 | US003 | US003 |
-|-|-|-|-|-|
-| RQF-05  |x| | | |
-| RQNF-01 | | | | |
-| RQNF-02 | | | | |
-| RQNF-03 | | | | |
-| RQNF-04 | | | | |
+| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 |
+|-|-|-|-|-|-|-|-|-|
+| RQF-01 | | | |x| | | | | |
+| RQF-02 |x| | | | | | | | |
+| RQF-03 | |x| | | | | | | |
+| RQF-04 | | |x| | | | | | |
+| RQF-05 | | | | |x| | | | |
+| RQNF-01 | | | | | | | | |
+| RQNF-02 | | | | | | | | |
+| RQNF-03 | | | | | | | | |
+| RQNF-04 | | | | | | | | |
+| RQNF-05 | | | | | | | | |
+| RQNF-06 | | | | | | | | |
+| RQNF-07 | | | | | | | | |
+| RQNF-08 | | | | | | | | |
