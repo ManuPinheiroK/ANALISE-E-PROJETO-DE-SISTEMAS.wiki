@@ -22,11 +22,12 @@
 > - US004 - Como usuário do CareMe, quero poder avaliar os cuidadores após cada serviço para garantir a qualidade dos serviços prestados e selecionar os melhores profissionais para futuros atendimentos.
 > - US008 - Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite.
 > - US016 - Eu como usuário do aplicativo CareMe, gostaria de um botão de emergência que conectasse com serviços de apoio, para casos de emergências medicas ou situações de segurança.
-> - US018 - Como usuário do CareMe Seria incrível ter um recurso de rastreamento de saúde no CareMe para monitorar minha condição física e medicamentos.
-> - US019 - Como usuário do CareMe Gostaria de uma comunidade online no CareMe para interagir com outros usuários e compartilhar experiências.
+> - US018 - "Como usuário do CareMe Seria incrível ter um recurso de rastreamento de saúde no CareMe para monitorar minha condição física e medicamentos."
+> - US019 - "Como usuário do CareMe Gostaria de uma comunidade online no CareMe para interagir com outros usuários e compartilhar experiências."
+> - US021 - "Eu como usuario do aplicativo CareMe, quero um recurso de geoolocalizaçao em tempo real, para que eu possa acompanhar o cuidador chegando ao meu local.
 
 ## Would Have:
-> -
+> - US020 - "Eu como usuário do aplicativo CareMe, gostaria de um sistema de promoções e/ou descontos especiais para clientes frequentes, para incentivar o uso continuo do aplicativo"
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
