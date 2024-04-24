@@ -6,16 +6,20 @@
 > - US009 - Eu, como usuário, gostaria que o aplicativo mostrasse o custo das minhas viagens para que eu possa ter controle financeiro dos meus gastos.
 > - US011 - Eu, como cuidador gostaria que o aplicativo mostrasse as necessidades de cada usuário para que eu possa lidar com cada um.
 > - US012 - Eu, como usuário gostaria que o aplicativo mostrasse o motorista em tempo real para que eu possa me preparar.
+> - US0013 - "Eu como usuário do aplicativo CareMe, gostaria que fosse implementado um acompanhamento em tempo real para poder ficar mais tranquilo e seguro com a viagem"
+> - US0014 - "Eu como usuário do aplicativo CareMe, gostaria de ter uma comunicação mais próxima do cuidador, para me sentir mais seguro e ter uma interação mais privada"
 
 ## Should Have:
 > - US002 - Como usuário do CareMe, quero ter suporte em vários idiomas para facilitar o uso do aplicativo por pessoas de diferentes nacionalidades e culturas.
 > - US007 - Como usuário do CareMe, quero receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes para me manter informado em tempo real.
 > - US006 - Como usuário com deficiência visual, preciso de suporte para leitores de tela no aplicativo.
 > - US010 - Eu, como usuário gostaria que o aplicativo mostrasse se o carro do cuidador é apto para minha cadeira de rodas para que ele consiga guardá-la.
+> - US0015 - "Eu como usuário do aplicativo CareMe, quero uma personalização de preferencias onde eu possa deixar salvo meus locais já visitados e/ou que eu vou com frequência, para deixar mais rápido e pratico de pedir um serviço"
 
 ## Could Have:
 > - US004 - Como usuário do CareMe, quero poder avaliar os cuidadores após cada serviço para garantir a qualidade dos serviços prestados e selecionar os melhores profissionais para futuros atendimentos.
 > - US008 - Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite.
+> - US0016 - "Eu como usuário do aplicativo CareMe, gostaria de um botão de emergência que conectasse com serviços de apoio, para casos de emergências medicas ou situações de segurança"
 
 ## Would Have:
 > -
@@ -179,6 +183,58 @@
 | Pós-condição: | Usuários podem alternar entre o modo noturno e o modo padrão conforme sua preferência de iluminação |
 | Efeitos colaterais: | Nenhum |
 
+| RQF - 13 | Acompanhamento em tempo real | 
+|-|-| 
+| Função: | poder acompanhar a viagem tempo real | 
+| Descrição: | permitir que o usuário do aplicativo CareMe possa acompanhar a sua viagem/serviço ou da pessoa que esta usufruindo da viagem/serviço em tempo real   | 
+| Entradas: | acompanhamento da viagem/serviço em tempo real |
+| Origem: | Aplicativo CareMe. |
+| Saídas: | acompanhamento da viagem/serviço em tempo real |
+| Destino: | Banco de dados do CareMe. |
+| Ação: | usuários do CareMe podem acompanhar em tempo real a viagem/serviço de quem esta usufruindo deles seja o próprio usuário do aplicativo ou outra pessoa para quem ele pediu |
+| Pré-condição: | Usuário deve estar logado no aplicativo CareMe. |
+| Pós-condição: |acompanhamento em tempo real realizado pelo usuário |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 14 | Comunicação | 
+|-|-| 
+| Função: |Comunicação mais próxima do cuidador com o usuário | 
+| Descrição: | Permitir conversas entre usuários e prestadores de serviços para que os usuários se sintam mais seguros e tenham conversas mais privados com seus cuidadores | 
+| Entradas: | Uma nova ferramenta dentro do aplicativo que disponibilize uma caixa de mensagens  |
+| Origem: | Aplicativo CareMe. |
+| Saídas: | caixa de mensagens entre usuários e cuidadores |
+| Destino: | Banco de dados do CareMe. |
+| Ação: | Usuário pede o serviço e poderá conversa através de uma caixa de mensagens com o cuidador que se disponibilizou para ele |
+| Pré-condição: | Usuário deve pedir um serviço/viagem no aplicativo CareMe. |
+| Pós-condição: | Conversa entre cuidador e usuário |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 15 | Personalização de preferencias | 
+|-|-| 
+| Função: | Personalização de preferencia de lugares | 
+| Descrição: | Permitir que o usuário possa salvar ou personalizar seu lugares preferidos ou visitados com frequência  | 
+| Entradas: | Seleção de lugares visitados ou favoritos do usuário  |
+| Origem: | Aplicativo CareMe. |
+| Saídas: | interface de seleção de lugares personalizada |
+| Destino: | Banco de dados do CareMe. |
+| Ação: | Poder deixar salvo ou personalizar lugares já visitados ou visitados com frequência |
+| Pré-condição: | O usuário deve usar a aba de pedir viagem/serviço . |
+| Pós-condição: | interface da aba de viagens/serviços referente a lugares personalizada de acordo com a preferencia do usuário |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 16 | Emergência | 
+|-|-| 
+| Função: | Botão de emergência medica ou de segurança | 
+| Descrição: | Permitir que o usuário do CareMe em caso de emergência possam solicitar ajuda medica ou de segurança com um botão integrado ao serviços de apoio | 
+| Entradas: | Situações de emergência |
+| Origem: | Aplicativo CareMe. |
+| Saídas: | Notificação para serviços de apoio sobre a situação do usuário do aplicativo CareMe e notificação no celular do usuário dizendo que o apoio já foi acionado |
+| Destino: | Sedes de apoio |
+| Ação: | O sistema do aplicativo CareMe aciona os serviços de apoio baseado na necessidade e nível de emergência do usuário do aplicativo CareMe |
+| Pré-condição: | O usuário deve ter uma situação de emergência |
+| Pós-condição: | O aplicativo aciona os serviços de apoio e notifica o usuário |
+| Efeitos colaterais: | Nenhum. |
+
 ### Requisitos não-funcionais:
 > - RQNF001 - O aplicativo deve pesar menos que 1GB. [Tamanho]
 > - RQNF002 - O aplicativo deve encontrar motorista em menos de 10 minutos. [Velocidade]
@@ -188,27 +244,39 @@
 > - RQNF006 - O aplicativo deve ser guardada com a maior segurança possível. [Segurança]
 > - RQNF007 - Deve ser projetado para suportar futuras atualizações de hardware e software. [Portabilidade]
 > - RQNF008 -  O sistema deve ser intuitivo e fácil de usar para os usuários idosos e pessoas com deficiência, com interface adaptável. [Usabilidade e Acessibilidade]
+> - RQNF009 - As contas de usuário devem ser protegidas por senhas [Segurança]
+> - RQNF0010 - O aplicativo deve ser suportado em hardwares ou softwares de gerações mais antigas [Portabilidade]
+> - RQNF0011 - O tempo de resposta do aplicativo referente a confirmação de pagamento deve ser igual ou menor que 15 segundos [Velocidade]
+> - RQNF0012 - O tempo de resposta do aplicativo referente a mensagem de encontro do motorista deve ser igual ou menor que 20  segundos [Velocidade]
 
 ## Matriz de Rastreabilidade
-| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 |
+| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 |
 |-|-|-|-|-|-|-|-|-|-|-|-|-|
-| RQF-01 | | | |x| | | | | | | | | |
-| RQF-02 |x| | | | | | | | | | | | |
-| RQF-03 | |x| | | | | | | | | | | |
-| RQF-04 | | |x| | | | | | | | | | |
-| RQF-05 | | | | |x| | | | | | | | |
-| RQF-06 | | | | | | | | |x| | | | |
-| RQF-07 | | | | | | | | | |x| | | |
-| RQF-08 | | | | | | | | | | |x| | |
-| RQF-09 | | | | | | | | | | | |X| |
-| RQF-10 | | | | | |X| | | | | | | |
-| RQF-11 | | | | | | |X| | | | | | |
-| RQF-12 | | | | | | | |X| | | | | |
-| RQNF-01 | | | | | | | | | | | | |
-| RQNF-02 | | | | | | | | | | | | |
-| RQNF-03 | | | | | | | | | | | | |
-| RQNF-04 | | | | | | | | | | | | |
-| RQNF-05 | | | | | | | | | | | | |
-| RQNF-06 | | | | | | | | | | | | |
-| RQNF-07 | | | | | | | | | | | | |
-| RQNF-08 | | | | | | | | | | | | |
+| RQF-01 | | | |x| | | | | | | | | | | | |
+| RQF-02 |x| | | | | | | | | | | | | | | |
+| RQF-03 | |x| | | | | | | | | | | | | | |
+| RQF-04 | | |x| | | | | | | | | | | | | |
+| RQF-05 | | | | |x| | | | | | | | | | | |
+| RQF-06 | | | | | | | | |x| | | | | | | |
+| RQF-07 | | | | | | | | | |x| | | | | | |
+| RQF-08 | | | | | | | | | | |x| | | | | |
+| RQF-09 | | | | | | | | | | | |X| | | | |
+| RQF-10 | | | | | |X| | | | | | | | | | |
+| RQF-11 | | | | | | |X| | | | | | | | | | 
+| RQF-12 | | | | | | | |X| | | | | | | | |
+| RQF-13 | | | | | | | | | | | | |x| | | | 
+| RQF-14 | | | | | | | | | | | | | |x| | |
+| RQF-15 | | | | | | | | | | | | | | |x| | 
+| RQF-16 | | | | | | | | | | | | | | | |x| 
+| RQNF-01 | | | | | | | | | | | | | | | |
+| RQNF-02 | | | | | | | | | | | | | | | |
+| RQNF-03 | | | | | | | | | | | | | | | |
+| RQNF-04 | | | | | | | | | | | | | | | |
+| RQNF-05 | | | | | | | | | | | | | | | |
+| RQNF-06 | | | | | | | | | | | | | | | |
+| RQNF-07 | | | | | | | | | | | | | | | |
+| RQNF-08 | | | | | | | | | | | | | | | |
+| RQNF-09 | | | | | | | | | | | | | | | |
+| RQNF-10 | | | | | | | | | | | | | | | |
+| RQNF-11 | | | | | | | | | | | | | | | |
+| RQNF-12 | | | | | | | | | | | | | | | |
