@@ -365,6 +365,8 @@
 > - RQNF016 - O aplicativo deve ter uma disponibilidade constante e poucas falhas. [Confiabilidade]
 > - RQNF017 - O aplicativo deve garantir a privacidade dos dados dos usuários, seguindo as regulamentações de proteção de dados, como o GDPR e a LGPD. [Privacidade]
 > - RQNF018 - O aplicativo deve ser capaz de se integrar facilmente com sistemas de gerenciamento de saúde eletrônica (EHR) para permitir o compartilhamento seguro de informações médicas relevantes entre os cuidadores e os profissionais de saúde. [Interoperabilidade]
+> - RQNF019 - O aplicativo deve ser capaz de integrar serviços de apoio para ajuda medica e de segurança do usuário [interoperabilidade]
+> - RQNF020 - O aplicativo deve garantir a segurança do usuário ao deixar ele nas mãos de um "desconhecido" [Segurança]
 
 ## Matriz de Rastreabilidade
 | | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 | US017 | US018 | US019 | US020 | US021 | US022 | US023 | US024 |
