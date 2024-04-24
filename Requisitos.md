@@ -6,20 +6,24 @@
 > - US009 - Eu, como usuário, gostaria que o aplicativo mostrasse o custo das minhas viagens para que eu possa ter controle financeiro dos meus gastos.
 > - US011 - Eu, como cuidador gostaria que o aplicativo mostrasse as necessidades de cada usuário para que eu possa lidar com cada um.
 > - US012 - Eu, como usuário gostaria que o aplicativo mostrasse o motorista em tempo real para que eu possa me preparar.
-> - US0013 - "Eu como usuário do aplicativo CareMe, gostaria que fosse implementado um acompanhamento em tempo real para poder ficar mais tranquilo e seguro com a viagem"
-> - US0014 - "Eu como usuário do aplicativo CareMe, gostaria de ter uma comunicação mais próxima do cuidador, para me sentir mais seguro e ter uma interação mais privada"
+> - US013 - Eu como usuário do aplicativo CareMe, gostaria que fosse implementado um acompanhamento em tempo real para poder ficar mais tranquilo e seguro com a viagem.
+> - US014 - Eu como usuário do aplicativo CareMe, gostaria de ter uma comunicação mais próxima do cuidador, para me sentir mais seguro e ter uma interação mais privada.
+> - US017 - Como usuário do CareMe, gostaria de mais opções disponíveis para atender minhas necessidades específicas, permitindo-me aproveitar o aplicativo ao máximo
 
 ## Should Have:
 > - US002 - Como usuário do CareMe, quero ter suporte em vários idiomas para facilitar o uso do aplicativo por pessoas de diferentes nacionalidades e culturas.
 > - US007 - Como usuário do CareMe, quero receber notificações sobre agendamentos, chegadas de cuidadores e outros eventos importantes para me manter informado em tempo real.
 > - US006 - Como usuário com deficiência visual, preciso de suporte para leitores de tela no aplicativo.
 > - US010 - Eu, como usuário gostaria que o aplicativo mostrasse se o carro do cuidador é apto para minha cadeira de rodas para que ele consiga guardá-la.
-> - US0015 - "Eu como usuário do aplicativo CareMe, quero uma personalização de preferencias onde eu possa deixar salvo meus locais já visitados e/ou que eu vou com frequência, para deixar mais rápido e pratico de pedir um serviço"
+> - US015 - Eu como usuário do aplicativo CareMe, quero uma personalização de preferencias onde eu possa deixar salvo meus locais já visitados e/ou que eu vou com frequência, para deixar mais rápido e pratico de pedir um serviço.
+> - US020 - Como usuário do CareMe  Seria ótimo se o CareMe estabelecesse parcerias para oferecer descontos exclusivos, incentivando o uso frequente do serviço.
 
 ## Could Have:
 > - US004 - Como usuário do CareMe, quero poder avaliar os cuidadores após cada serviço para garantir a qualidade dos serviços prestados e selecionar os melhores profissionais para futuros atendimentos.
 > - US008 - Gostaria de um modo noturno para facilitar a leitura do aplicativo à noite.
-> - US0016 - "Eu como usuário do aplicativo CareMe, gostaria de um botão de emergência que conectasse com serviços de apoio, para casos de emergências medicas ou situações de segurança"
+> - US016 - Eu como usuário do aplicativo CareMe, gostaria de um botão de emergência que conectasse com serviços de apoio, para casos de emergências medicas ou situações de segurança.
+> - US018 - Como usuário do CareMe Seria incrível ter um recurso de rastreamento de saúde no CareMe para monitorar minha condição física e medicamentos.
+> - US019 - Como usuário do CareMe Gostaria de uma comunidade online no CareMe para interagir com outros usuários e compartilhar experiências.
 
 ## Would Have:
 > -
@@ -235,6 +239,58 @@
 | Pós-condição: | O aplicativo aciona os serviços de apoio e notifica o usuário |
 | Efeitos colaterais: | Nenhum. |
 
+| RQF - 17 | Mais Opções para Atender Necessidades Específicas |
+|-|-|
+| Função: | Adicionar mais opções no aplicativo para atender às necessidades específicas dos usuários |
+| Descrição: | Este requisito visa ampliar as opções disponíveis no aplicativo CareMe para permitir que os usuários possam personalizar e adaptar melhor o uso do aplicativo de acordo com suas necessidades individuais, aumentando assim a sua utilidade e aproveitamento máximo. |
+| Entradas: | Preferências e necessidades específicas dos usuários |
+| Origem: | Usuário do aplicativo CareMe |
+| Saídas: | Novas funcionalidades e opções disponíveis no aplicativo |
+| Destino: | Interface do aplicativo CareMe |
+| Ação: | O aplicativo será atualizado para incluir mais opções e funcionalidades que atendam às necessidades específicas dos usuários, proporcionando uma experiência mais personalizada e adaptada às suas preferências. |
+| Pré-condição: | Identificação das necessidades e preferências dos usuários |
+| Pós-condição: | Usuários têm acesso a um conjunto expandido de opções para personalizar o uso do aplicativo de acordo com suas necessidades específicas |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 18 | Recurso de Rastreamento de Saúde |
+|-|-|
+| Função: | Implementar um recurso de rastreamento de saúde no CareMe |
+| Descrição: | Este requisito tem como objetivo fornecer aos usuários do CareMe a capacidade de monitorar sua condição física e medicamentos por meio de um recurso de rastreamento de saúde integrado ao aplicativo. |
+| Entradas: | Dados de saúde do usuário, informações sobre medicamentos |
+| Origem: | Usuário do aplicativo CareMe |
+| Saídas: | Visualização de dados de saúde e medicamentos |
+| Destino: | Interface do aplicativo CareMe |
+| Ação: | O aplicativo permitirá que os usuários registrem e acompanhem sua condição física, bem como o uso de medicamentos, através de um recurso de rastreamento de saúde que incluirá gráficos, alertas e outras funcionalidades para auxiliar no monitoramento. |
+| Pré-condição: | Desenvolvimento e integração do recurso de rastreamento de saúde no aplicativo |
+| Pós-condição: | Usuários têm acesso a um recurso completo de rastreamento de saúde para monitorar sua condição física e medicamentos |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 19 | Comunidade Online no CareMe |
+|-|-|
+| Função: | Implementar uma comunidade online dentro do CareMe |
+| Descrição: | Este requisito tem como objetivo oferecer aos usuários do CareMe a oportunidade de interagir com outros usuários, compartilhar experiências, trocar informações e oferecer suporte mútuo por meio de uma plataforma de comunidade online integrada ao aplicativo. |
+| Entradas: | Interações dos usuários na comunidade online |
+| Origem: | Usuários do aplicativo CareMe |
+| Saídas: | Conteúdo gerado pelos usuários, interações na comunidade |
+| Destino: | Interface do aplicativo CareMe |
+| Ação: | O aplicativo disponibilizará uma plataforma de comunidade online onde os usuários poderão participar de discussões, postar perguntas, compartilhar experiências, fornecer dicas e oferecer apoio uns aos outros. |
+| Pré-condição: | Desenvolvimento e integração da comunidade online no aplicativo |
+| Pós-condição: | Usuários têm acesso a uma comunidade online ativa e colaborativa dentro do CareMe |
+| Efeitos colaterais: | Nenhum |
+
+| RQF - 20 | Parcerias para Descontos Exclusivos |
+|-|-|
+| Função: | Estabelecer parcerias para oferecer descontos exclusivos aos usuários do CareMe |
+| Descrição: | Este requisito tem como objetivo aumentar o valor percebido do serviço CareMe, incentivando os usuários a utilizar o aplicativo de forma mais frequente, por meio da oferta de descontos exclusivos em produtos e serviços por meio de parcerias estabelecidas com outras empresas. |
+| Entradas: | Ofertas de parcerias, preferências dos usuários |
+| Origem: | Equipe de parcerias do CareMe, empresas parceiras |
+| Saídas: | Descontos exclusivos oferecidos aos usuários |
+| Destino: | Interface do aplicativo CareMe |
+| Ação: | O CareMe estabelecerá parcerias com empresas para oferecer descontos exclusivos em produtos e serviços relevantes para os usuários, exibindo essas ofertas na interface do aplicativo para incentivar o uso frequente do serviço. |
+| Pré-condição: | Identificação e estabelecimento de parcerias com empresas |
+| Pós-condição: | Usuários têm acesso a descontos exclusivos por meio do aplicativo CareMe |
+| Efeitos colaterais: | Aumento da fidelidade dos usuários e aumento do uso do aplicativo |
+
 ### Requisitos não-funcionais:
 > - RQNF001 - O aplicativo deve pesar menos que 1GB. [Tamanho]
 > - RQNF002 - O aplicativo deve encontrar motorista em menos de 10 minutos. [Velocidade]
@@ -245,38 +301,50 @@
 > - RQNF007 - Deve ser projetado para suportar futuras atualizações de hardware e software. [Portabilidade]
 > - RQNF008 -  O sistema deve ser intuitivo e fácil de usar para os usuários idosos e pessoas com deficiência, com interface adaptável. [Usabilidade e Acessibilidade]
 > - RQNF009 - As contas de usuário devem ser protegidas por senhas [Segurança]
-> - RQNF0010 - O aplicativo deve ser suportado em hardwares ou softwares de gerações mais antigas [Portabilidade]
-> - RQNF0011 - O tempo de resposta do aplicativo referente a confirmação de pagamento deve ser igual ou menor que 15 segundos [Velocidade]
-> - RQNF0012 - O tempo de resposta do aplicativo referente a mensagem de encontro do motorista deve ser igual ou menor que 20  segundos [Velocidade]
+> - RQNF010 - O aplicativo deve ser suportado em hardwares ou softwares de gerações mais antigas [Portabilidade]
+> - RQNF011 - O tempo de resposta do aplicativo referente a confirmação de pagamento deve ser igual ou menor que 15 segundos [Velocidade]
+> - RQNF012 - O tempo de resposta do aplicativo referente a mensagem de encontro do motorista deve ser igual ou menor que 20  segundos [Velocidade]
+> - RQNF013 - O aplicativo deve ter uma interface intuitiva para todos. [Facilidade de uso]
+> - RQNF014 - O aplicativo deve ter uma resposta rápida às solicitações. [Velocidade]
+> - RQNF015 - O aplicativo deve ter facilidade de atualização e correção. [Robustez]
+> - RQNF016 - O aplicativo deve ter uma disponibilidade constante e poucas falhas. [Confiabilidade]
 
 ## Matriz de Rastreabilidade
-| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 |
-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-| RQF-01 | | | |x| | | | | | | | | | | | |
-| RQF-02 |x| | | | | | | | | | | | | | | |
-| RQF-03 | |x| | | | | | | | | | | | | | |
-| RQF-04 | | |x| | | | | | | | | | | | | |
-| RQF-05 | | | | |x| | | | | | | | | | | |
-| RQF-06 | | | | | | | | |x| | | | | | | |
-| RQF-07 | | | | | | | | | |x| | | | | | |
-| RQF-08 | | | | | | | | | | |x| | | | | |
-| RQF-09 | | | | | | | | | | | |X| | | | |
-| RQF-10 | | | | | |X| | | | | | | | | | |
-| RQF-11 | | | | | | |X| | | | | | | | | | 
-| RQF-12 | | | | | | | |X| | | | | | | | |
-| RQF-13 | | | | | | | | | | | | |x| | | | 
-| RQF-14 | | | | | | | | | | | | | |x| | |
-| RQF-15 | | | | | | | | | | | | | | |x| | 
-| RQF-16 | | | | | | | | | | | | | | | |x| 
-| RQNF-01 | | | | | | | | | | | | | | | |
-| RQNF-02 | | | | | | | | | | | | | | | |
-| RQNF-03 | | | | | | | | | | | | | | | |
-| RQNF-04 | | | | | | | | | | | | | | | |
-| RQNF-05 | | | | | | | | | | | | | | | |
-| RQNF-06 | | | | | | | | | | | | | | | |
-| RQNF-07 | | | | | | | | | | | | | | | |
-| RQNF-08 | | | | | | | | | | | | | | | |
-| RQNF-09 | | | | | | | | | | | | | | | |
-| RQNF-10 | | | | | | | | | | | | | | | |
-| RQNF-11 | | | | | | | | | | | | | | | |
-| RQNF-12 | | | | | | | | | | | | | | | |
+| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 | US017 | US018 | US019 | US020 |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| RQF-01 | | | |x| | | | | | | | | | | | | | | | |
+| RQF-02 |x| | | | | | | | | | | | | | | | | | | |
+| RQF-03 | |x| | | | | | | | | | | | | | | | | | |
+| RQF-04 | | |x| | | | | | | | | | | | | | | | | |
+| RQF-05 | | | | |x| | | | | | | | | | | | | | | |
+| RQF-06 | | | | | | | | |x| | | | | | | | | | | |
+| RQF-07 | | | | | | | | | |x| | | | | | | | | | |
+| RQF-08 | | | | | | | | | | |x| | | | | | | | | |
+| RQF-09 | | | | | | | | | | | |X| | | | | | | | |
+| RQF-10 | | | | | |X| | | | | | | | | | | | | | |
+| RQF-11 | | | | | | |X| | | | | | | | | | | | | |
+| RQF-12 | | | | | | | |X| | | | | | | | | | | | |
+| RQF-13 | | | | | | | | | | | | |x| | | | | | | |
+| RQF-14 | | | | | | | | | | | | | |x| | | | | | |
+| RQF-15 | | | | | | | | | | | | | | |x| | | | | |
+| RQF-16 | | | | | | | | | | | | | | | |x| | | | |
+| RQF-17 | | | | | | | | | | | | | | | | |x| | | |
+| RQF-18 | | | | | | | | | | | | | | | | | |x| | |
+| RQF-19 | | | | | | | | | | | | | | | | | | |x| |
+| RQF-20 | | | | | | | | | | | | | | | | | | | |x|
+| RQNF-01 | | | | | | | | | | | | | | | | | | | |
+| RQNF-02 | | | | | | | | | | | | | | | | | | | |
+| RQNF-03 | | | | | | | | | | | | | | | | | | | |
+| RQNF-04 | | | | | | | | | | | | | | | | | | | |
+| RQNF-05 | | | | | | | | | | | | | | | | | | | |
+| RQNF-06 | | | | | | | | | | | | | | | | | | | |
+| RQNF-07 | | | | | | | | | | | | | | | | | | | |
+| RQNF-08 | | | | | | | | | | | | | | | | | | | |
+| RQNF-09 | | | | | | | | | | | | | | | | | | | |
+| RQNF-10 | | | | | | | | | | | | | | | | | | | |
+| RQNF-11 | | | | | | | | | | | | | | | | | | | |
+| RQNF-12 | | | | | | | | | | | | | | | | | | | |
+| RQNF-13 | | | | | | | | | | | | | | | | | | | |
+| RQNF-14 | | | | | | | | | | | | | | | | | | | |
+| RQNF-15 | | | | | | | | | | | | | | | | | | | |
+| RQNF-16 | | | | | | | | | | | | | | | | | | | |
