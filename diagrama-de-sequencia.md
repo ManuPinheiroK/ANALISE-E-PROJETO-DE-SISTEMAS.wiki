@@ -1,1 +1,0 @@
-[diagrama de sequencia](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/wiki/diagrama-de-sequencia)
