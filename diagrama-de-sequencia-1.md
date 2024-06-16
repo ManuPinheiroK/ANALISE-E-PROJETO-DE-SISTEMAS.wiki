@@ -5,4 +5,4 @@
 
 ![image](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162927331/380e34f8-2064-4007-ba10-0cebd384ffe7)
 
-![Sequence diagram.pdf](https://github.com/user-attachments/files/15855839/Sequence.diagram.pdf)
+![Sequence diagram](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/136358937/95db6ae0-2f23-48c5-a782-e7551f61e631)
