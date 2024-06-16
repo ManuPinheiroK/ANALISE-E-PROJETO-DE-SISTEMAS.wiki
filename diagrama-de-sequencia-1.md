@@ -1,5 +1,6 @@
 
-![Diagrama de seguencia](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162511080/3ab54a79-d502-4a16-b701-917d41cbabc8)
+![Diagrama de seguencia](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162511080/414b5451-1c98-457a-b52a-0f8393b6a4ce)
+
 
 ![Captura de tela 2024-06-15 195505](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162511080/a96fd85b-4488-4445-a091-020f96674ccd)
 
