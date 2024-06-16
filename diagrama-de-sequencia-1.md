@@ -4,3 +4,5 @@
 ![Captura de tela 2024-06-15 195505](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162511080/a96fd85b-4488-4445-a091-020f96674ccd)
 
 ![image](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162927331/380e34f8-2064-4007-ba10-0cebd384ffe7)
+
+![Sequence diagram.pdf](https://github.com/user-attachments/files/15855839/Sequence.diagram.pdf)
