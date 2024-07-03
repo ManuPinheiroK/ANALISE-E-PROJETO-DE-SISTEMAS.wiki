@@ -57,3 +57,4 @@ Métodos adicionais: agendar
 __Atributos: __valor, data Vencimento, status
 
 __Métodos:__ gerar Fatura, realizar Pagamento
+![IMG_0118](https://github.com/ManuPinheiroK/ANALISE-E-PROJETO-DE-SISTEMAS/assets/162927331/2f94dea8-9e9b-49b5-829e-6b07f3a205e8)
